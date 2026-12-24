@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>LembraNiver — Cadastro</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <h1>LembraNiver</h1>
+    <nav>
+      <a href="index.html">Início</a>
+      <a href="cadastro.html">Cadastro</a>
+      <a href="lista.html">Lista</a>
+    </nav>
+  </header>
+
+  <main>
+    <h2>Cadastrar aniversário</h2>
+    <form id="form-niver">
+      <label for="nome">Nome</label>
+      <input id="nome" name="nome" type="text" required />
+
+      <label for="data">Data de nascimento</label>
+      <input id="data" name="data" type="date" required />
+
+      <button type="submit">Guardar</button>
+    </form>
+    <p id="mensagem" aria-live="polite"></p>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
